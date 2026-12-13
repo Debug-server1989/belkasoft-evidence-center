@@ -123,3 +123,4 @@ It reads E01, Ex01, AFF4, RAW, VHD, VHDX, and DMG images, plus logical folder st
 Belkasoft Evidence Center is a commercial product of Belkasoft. Windows, BitLocker, and other trademarks belong to their respective owners. Feature availability and format support can change between releases, so check the vendor documentation for your installed version.
 
 <!-- m:6dad8c610a -->
+
